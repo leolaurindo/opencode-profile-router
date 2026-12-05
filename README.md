@@ -1,5 +1,18 @@
 # Opencode Profile Router
 
+> **This project is no longer maintained.** Since 1.8.24 and 2.x.x,
+> OpenCode supports multiple accounts per provider and agent-specific 
+> skill permissions, so many of the workflows this router was built 
+> for can be handled natively.
+> 
+> The router may still be useful for automatic profile selection by directory or keeping
+> work and personal sessions and configuration separate. If you rely on those
+> features, feel free to fork the project.
+> 
+> ~ Leo
+
+---
+
 Tiny profile wrapper for OpenCode.
 
 Compatible with the `opencode` version in `.opencode-version`.
